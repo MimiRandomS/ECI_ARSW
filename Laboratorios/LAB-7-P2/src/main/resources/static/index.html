@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dibujo Colaborativo - WebSockets STOMP</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/webjars/jquery/jquery.min.js"></script>
+    <script src="/webjars/sockjs-client/sockjs.min.js"></script>
+    <script src="/webjars/stomp-websocket/stomp.min.js"></script>
+    <script src="/app.js"></script>
+</head>
+
+<body onload="app.init()">
+<div class="container">
+
+    <div class="control-panel">
+        <div class="control-group">
+            <label for="drawingId">ID de Dibujo:</label>
+            <input id="drawingId" type="number" value="1" min="1" placeholder="Ej: 1, 2, 3..."/>
+            <button id="btnConnect" class="btn-primary">Conectar</button>
+        </div>
+
+        <div class="status-section">
+            <span class="status-label">Estado:</span>
+            <span id="connectionStatus" class="status-text">Desconectado</span>
+        </div>
+    </div>
+
+    <div class="canvas-container">
+        <canvas id="canvas" width="900" height="600"></canvas>
+    </div>
+
+</div>
+</body>
+</html>

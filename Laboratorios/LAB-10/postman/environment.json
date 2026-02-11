@@ -1,0 +1,24 @@
+{
+  "name": "Azure Functions Environment",
+  "values": [
+    {
+      "key": "fibonacciUrl",
+      "value": "functionprojectfibonnaci-cqc0fub7hcafg7f0.eastus2-01.azurewebsites.net/api/Fibonacci",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "fibonacciRecursiveUrl",
+      "value": "functionprojectfibonnaci-cqc0fub7hcafg7f0.eastus2-01.azurewebsites.net/api/FibRecursive",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "nth",
+      "value": "1000",
+      "enabled": true,
+      "type": "default"
+    }
+  ],
+  "_postman_variable_scope": "environment"
+}

@@ -1,0 +1,36 @@
+LAB01
+https://github.com/ARSW-ECI/PARALLELISM-JAVA_THREADS-INTRODUCTION_BLACKLISTSEARCH
+
+LAB02 Y PARCIAL PRACTICO FINAL
+https://github.com/ARSW-ECI/concurrent-prog-dogs-race-master
+
+LAB03
+https://github.com/ARSW-ECI-archive/ConcurrentProgramming_Syncrhronization_DeadLocks_ThsSuspension
+
+LAB04
+https://github.com/ARSW-ECI-archive/SpringBoot_REST_API_Blueprints
+
+LAB05
+https://github.com/ARSW-ECI-archive/SpringBoot_REST_API_Blueprints_Part2
+
+PRIMER PARCIAL PRACTICO
+https://github.com/DiegoATG/Parcial1
+
+LAB06
+https://github.com/ARSW-ECI/HTML5-JS_REST_CLIENT_Blueprints-1
+
+LAB07
+Parte 1: https://github.com/ARSW-ECI/HTML5-JS_REST_CLIENT_Blueprints-2
+
+Parte 2: https://github.com/ARSW-ECI-archive/HTML5_JS_STOMP_WebSockets
+
+SEGUNDO PARCIAL PRACTICO
+https://github.com/DiegoATG/ARSW-2025-01-Parcial2Corte
+
+LAB09
+https://github.com/DiegoATG/ARSW_LOAD-BALANCING_AZURE
+
+LAB10
+DiegoATG/ARSW_LOAD-BALANCING_AZURE_II (github.com)
+
+
